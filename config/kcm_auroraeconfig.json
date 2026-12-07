@@ -38,6 +38,7 @@
         "Description[tr]": "Pencere dekorasyonu teması işletkesi",
         "Description[ug]": "كۆزنەك زىننەتلەش ئۆرنەك موتورى",
         "Description[uk]": "Рушій тем обрамлення вікон",
+        "Description[uz]": "Oyna bezagi mavzulari mexanizmi",
         "Description[zh_CN]": "窗口装饰主题引擎",
         "Description[zh_TW]": "視窗裝飾主題引擎",
         "Name": "Aurorae Window Decoration",
@@ -78,6 +79,7 @@
         "Name[tr]": "Aurorae Pencere Dekorasyonu",
         "Name[ug]": "قۇتۇپ نۇرى كۆزنەك بېزىكى",
         "Name[uk]": "Декорації вікон Aurorae",
+        "Name[uz]": "Aurorae oyna bezagi",
         "Name[zh_CN]": "Aurorae 极光窗口装饰",
         "Name[zh_TW]": "Aurorae 視窗裝飾"
     }
