@@ -102,8 +102,8 @@ msgid ""
 "Check this option if the window border should be painted in the titlebar "
 "color. Otherwise it will be painted in the background color."
 msgstr ""
-"Atzīmējiet šo opciju, ja vēlies, lai loga apmale būtu virsrakstjoslas krāsā. "
-"Citādi tā būs fona krāsā."
+"Atzīmējiet šo opciju, ja vēlaties, lai loga apmale būtu virsrakstjoslas "
+"krāsā. Citādi tā būs fona krāsā."
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_coloredBorder)
 #: v1/themes/plastik/package/contents/ui/config.ui:56
@@ -118,11 +118,11 @@ msgid ""
 "Check this option if you want the buttons to fade in when the mouse pointer "
 "hovers over them and fade out again when it moves away."
 msgstr ""
-"Atzīmējiet šo opciju, ja vēlaties, lai pogas fokusētos, kad virs tām noliek "
-"peles kursoru un lai fokuss pazustu, kad to aizbīda prom."
+"Atzīmējiet šo opciju, ja vēlaties, lai pogas pakāpeniski parādītos, kad virs "
+"tām novieto peles rādītāju, un izgaistu, kad to aizvirza prom."
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_animateButtons)
 #: v1/themes/plastik/package/contents/ui/config.ui:69
 #, kde-format
 msgid "Animate buttons"
-msgstr "Pogām ir animācijas"
+msgstr "Animēt pogas"
